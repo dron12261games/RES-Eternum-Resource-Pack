@@ -105,15 +105,6 @@ maps
 			stderriserror = true;
 		}
 		
-		fieldtypes
-		{
-			
-			sector
-			{
-				ypanningfloor = 1;
-			}
-		}
-		
 		scriptdocuments
 		{
 			
